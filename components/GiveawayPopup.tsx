@@ -103,7 +103,7 @@ export default function GiveawayPopup() {
                 pausing the bar (hover/focus) pauses the timer too. */}
             <div className="absolute inset-x-0 bottom-0 h-1.5 bg-white/15" aria-hidden>
               <div
-                className="holiday-countdown h-full origin-left bg-[#e9c46a]"
+                className="holiday-countdown h-full origin-left bg-[#ffc8dc]"
                 style={{
                   animationDuration: `${SHOW_FOR_MS}ms`,
                   animationPlayState: paused ? "paused" : "running"
