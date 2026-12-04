@@ -26,18 +26,11 @@ interface BrandSaleRule {
 // (Baby Bake, Baby Blush Duo — a "Baby Pink" shade is NOT a mini), plus the
 // minis whose names only give a size: 2ml concealers & correctors, 7ml
 // mascara, 30ml setting spray, 10ml EDP. (?<![\d.]) stops "4.2ml" matching.
-const HUDA_MINIS = /\bmini\b|^baby\b|\btravel\b|(?<![\d.])2\s?ml\b|(?<![\d.])7\s?ml\b|setting spray 30\s?ml|eau de parfum 10\s?ml/i;
+export const HUDA_MINIS = /\bmini\b|^baby\b|\btravel\b|(?<![\d.])2\s?ml\b|(?<![\d.])7\s?ml\b|setting spray 30\s?ml|eau de parfum 10\s?ml/i;
 
-const RULES: BrandSaleRule[] = [
-  // Huda Beauty — 15% off every full-size product (started 2026-11-18).
-  {
-    brand: "huda beauty",
-    pct: 15,
-    label: "15% Off",
-    exclude: HUDA_MINIS,
-    excludeIds: []
-  }
-];
+// Huda Beauty 15% off full-size (2026-11-18 → ended 2026-12-04). To run it
+// again: { brand: "huda beauty", pct: 15, label: "15% Off", exclude: HUDA_MINIS }
+const RULES: BrandSaleRule[] = [];
 
 export interface BrandSale {
   pct: number;

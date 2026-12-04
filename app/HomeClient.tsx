@@ -15,7 +15,9 @@ import ShopByBrand from "@/components/ShopByBrand";
 import SearchAutocomplete from "@/components/SearchAutocomplete";
 import ProductCard from "@/components/ProductCard";
 import { toProductCardData } from "@/lib/product-card-data";
-import HolidayPopup from "@/components/HolidayPopup";
+import GiveawayPopup from "@/components/GiveawayPopup";
+import GiveawayPoster, { GIVEAWAY_CTA_CLASS } from "@/components/GiveawayPoster";
+import { GIVEAWAY_ACTIVE } from "@/lib/giveaway";
 import HolidaySection from "@/components/HolidaySection";
 
 export interface HomePromoBlock {
@@ -59,7 +61,22 @@ export default function HomeClient({
     <div className="flex flex-col">
       <HeroSection orderCount={orderCount} />
 
-      <HolidayPopup />
+      {GIVEAWAY_ACTIVE ? (
+        <>
+          <GiveawayPopup />
+          <section aria-labelledby="giveaway-heading" className="mx-auto w-full max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
+            <GiveawayPoster
+              variant="banner"
+              headingId="giveaway-heading"
+              cta={
+                <a href="#shop-categories" className={GIVEAWAY_CTA_CLASS}>
+                  Start shopping
+                </a>
+              }
+            />
+          </section>
+        </>
+      ) : null}
       <HolidaySection products={holidayProducts.map(toProductCardData)} />
 
       <PromotionsSection promos={homePromos} />

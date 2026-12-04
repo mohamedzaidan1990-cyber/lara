@@ -364,7 +364,7 @@ h4,
 .holiday-twinkle {
   animation: holidayTwinkle 3.2s ease-in-out infinite;
 }
-/* Duration is set inline (must match SHOW_FOR_MS in HolidayPopup). It is a
+/* Duration is set inline (must match SHOW_FOR_MS in GiveawayPopup). It is a
    functional timer, so it is deliberately NOT disabled for reduced motion. */
 @keyframes holidayCountdown {
   from {
