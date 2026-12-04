@@ -17,11 +17,7 @@ export interface HomePromo {
 }
 
 export const HOME_PROMOS: HomePromo[] = [
-  {
-    slug: "kiehls-limited-time-offer",
-    title: "Kiehl's Limited Time Offer",
-    productIds: ["c39655d2-3dfd-4268-a3ec-ff59bec6699d"]
-  }
+  // Kiehl's Limited Time Offer ended 2026-12-04.
 ];
 
 export function getHomePromoBySlug(slug: string): HomePromo | null {
