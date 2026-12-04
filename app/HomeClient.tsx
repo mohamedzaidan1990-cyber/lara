@@ -59,12 +59,10 @@ export default function HomeClient({
 
   return (
     <div className="flex flex-col">
-      <HeroSection orderCount={orderCount} />
-
       {GIVEAWAY_ACTIVE ? (
         <>
           <GiveawayPopup />
-          <section aria-labelledby="giveaway-heading" className="mx-auto w-full max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
+          <section aria-labelledby="giveaway-heading" className="mx-auto w-full max-w-7xl px-4 pb-8 pt-4 sm:px-6 lg:px-8">
             <GiveawayPoster
               variant="banner"
               headingId="giveaway-heading"
@@ -77,6 +75,9 @@ export default function HomeClient({
           </section>
         </>
       ) : null}
+
+      <HeroSection orderCount={orderCount} />
+
       <HolidaySection products={holidayProducts.map(toProductCardData)} />
 
       <PromotionsSection promos={homePromos} />
