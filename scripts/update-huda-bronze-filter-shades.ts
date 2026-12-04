@@ -76,6 +76,6 @@ async function main(): Promise<void> {
     `;
   }
   const v = await sql`select shade_name, sort_order from product_variants where product_id = ${PRODUCT_ID} order by sort_order`;
-  console.log("Variants:", v.map((x) => x.shade_name).join(", "));
+  console.log("Variants:", (v as Array<{ shade_name: string }>).map((x) => x.shade_name).join(", "));
 }
 main().catch((err) => { console.error("Failed:", err); process.exit(1); });
