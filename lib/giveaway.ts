@@ -3,7 +3,7 @@
 // Whish, enters the draw for an iPhone 18 Pro Max (plus other gifts).
 // To end it: set GIVEAWAY_ACTIVE = false.
 
-export const GIVEAWAY_ACTIVE = true;
+export const GIVEAWAY_ACTIVE = false;
 
 export const GIVEAWAY_EYEBROW = "Christmas giveaway";
 export const GIVEAWAY_TITLE = "Make this Christmas merrier";
